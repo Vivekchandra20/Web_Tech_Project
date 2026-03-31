@@ -1,0 +1,56 @@
+# dependencies
+/node_modules
+**/node_modules/
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# misc
+*.pem
+
+# coverage
+/coverage
+
+# cache
+.cache/
+
+# runtime uploads
+backend/src/uploads/*
+backend/uploads/*
+!backend/uploads/.gitkeep
